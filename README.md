@@ -2,7 +2,7 @@
 
 <p align="center"><img src="docs/figures/device.jpg" width="45%"></p>
 
-A low-cost, portable single-channel EEG recorder for sleep studies. An AD8232 and an MCP602 amplify and filter the EEG signal, and an ESP32 samples it at 256 Hz and stores it on a microSD card for offline analysis. The parts cost under 60 US dollars.
+This is a low-cost, portable single-channel EEG recorder for sleep studies. An AD8232 and an MCP602 amplify and filter the EEG signal, and an ESP32 samples it at 256 Hz and stores it on a microSD card for offline analysis. The parts cost under 60 US dollars.
 
 This repository contains the hardware and firmware. The recordings are analysed with [NeuroNap](https://github.com/myltiplex1/NeuroNap), a separate Gradio app that filters the signal, plots the frequency bands, scores sleep stages with YASA and explains the results through a retrieval-augmented language model.
 
