@@ -1,0 +1,9 @@
+# EEG recordings
+*.csv
+eeg_raw*
+# Build and editor files
+build/
+.vscode/
+.DS_Store
+# Loose photos (the README photo lives in docs/figures)
+/photo_*.jpg
