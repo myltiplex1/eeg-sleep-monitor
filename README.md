@@ -100,10 +100,6 @@ docs/figures/      Images used in this README
 
 E. O. Soyinka and O. O. Ilori, "A Low-Cost EEG Sleep Monitoring System with YASA-Based Classification and LLM-Assisted Analysis," *Ife Journal of Information and Communication Technology*, vol. 8, 2024.
 
-## Author
-
-Enoch Soyinka, Department of Electronic and Electrical Engineering, Obafemi Awolowo University, under the supervision of Dr Olusoji O. Ilori.
-
 ## License
 
 This project is released under the [MIT License](LICENSE).
